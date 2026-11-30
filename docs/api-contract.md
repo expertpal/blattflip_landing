@@ -61,7 +61,7 @@ Example: [`library-stats.example.json`](library-stats.example.json)
 | `library.city` | string | yes | Shown in the headline: "Eine Schulbibliothek in *{city}*." |
 | `metrics.booksInStock` | Metric | yes | "Bücher im Bestand" |
 | `metrics.students` | Metric | yes | "Kinder an der Schule" |
-| `metrics.volunteers` | Metric | yes | "ehrenamtliche Helfer" |
+| `metrics.volunteers` | Metric | yes | "Helferinnen und Helfer" |
 | `loansPerMonth` | LoanMonth[] | yes | Chart data, **oldest first**, consecutive months. |
 
 **Metric**
