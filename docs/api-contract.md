@@ -1,14 +1,13 @@
 # Landing page – FE/BE API contract
 
-Two public, unauthenticated endpoints are used by `index_new.html`:
+Two public, unauthenticated endpoints are used by `index.html` and `index_new.html`:
 
 | Purpose | Method & path |
 |---|---|
 | Statistics block ("Ein Einblick aus dem Schulalltag") | `GET /api/v1/public/library-stats` |
 | Contact modal ("Blattflip an Ihrer Schule") | `POST /api/v1/public/contact-requests` |
 
-The paths are relative to `API_BASE` (constant at the top of the page script, empty = same origin).
-If the API runs on another origin, it must send CORS headers allowing `https://blattflip.de`
+Both endpoints use `https://api.blattflip.de`. The API must send CORS headers allowing `https://blattflip.de`
 (`Access-Control-Allow-Origin`, and for the POST also `Access-Control-Allow-Headers: Content-Type`).
 
 All payloads are JSON, UTF-8. Dates are ISO 8601, timestamps in UTC.
