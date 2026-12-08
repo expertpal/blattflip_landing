@@ -81,7 +81,7 @@
 
         .hero {
             text-align: center;
-            padding: clamp(64px, 10vh, 100px) 0 56px;
+            padding: clamp(64px, 10vh, 100px) 0 40px;
         }
 
         .logo {
@@ -705,27 +705,6 @@
             line-height: 1.6;
         }
 
-        .section-nav {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 8px 26px;
-            padding-bottom: 48px;
-        }
-
-        .section-nav a {
-            font-size: 0.875rem;
-            color: var(--text);
-            text-decoration: none;
-            padding: 8px 0;
-        }
-
-        .section-nav a:hover {
-            color: var(--green);
-            text-decoration: underline;
-            text-underline-offset: 5px;
-        }
-
         .purpose {
             border-top: 1px solid var(--line);
             padding: 52px 0 58px;
@@ -1000,10 +979,6 @@
         /* ---------- Responsive ---------- */
 
         @media (max-width: 760px) {
-            .section-nav {
-                padding-bottom: 28px;
-            }
-
             .purpose {
                 padding: 36px 0 44px;
             }
@@ -1058,10 +1033,6 @@
 
             .hero-reassurance {
                 max-width: 260px;
-            }
-
-            .section-nav {
-                gap: 6px 22px;
             }
 
             .licence,
@@ -1172,19 +1143,12 @@
             <p class="hero-reassurance">Ein Smartphone genügt. Keine App-Installation nötig.</p>
         </header>
 
-        <nav class="section-nav" aria-label="Seitenabschnitte">
-            <a href="#idee">Unsere Idee</a>
-            <a href="#einblick">Im Schulalltag</a>
-            <a href="#preise">Preise</a>
-            <a href="#fragen">Häufige Fragen</a>
-        </nav>
-
         <section id="idee" class="purpose" aria-labelledby="purpose-title">
             <div class="eyebrow">Für die Menschen hinter der Schulbibliothek</div>
             <div class="purpose-layout">
                 <h2 id="purpose-title">Nicht nur Bücher verwalten.<span>Eine Schulbibliothek möglich machen.</span></h2>
                 <div class="purpose-copy">
-                    <p>Blattflip ist direkt aus dem Bibliotheksalltag einer Grundschule entstanden. Für Lehrkräfte und Eltern, die gemeinsam einen Ort schaffen, an dem Kinder Bücher entdecken.</p>
+                    <p>Blattflip ist im Alltag einer bestehenden Grundschulbibliothek entstanden. Es unterstützt Lehrkräfte und Eltern dabei, die Bibliothek gemeinsam zu organisieren und Kindern den Zugang zu Büchern zu erleichtern.</p>
                     <p>Deshalb geht es um mehr als einen Bücherkatalog: um eine einfache Ausleihe, Helferinnen und Helfer, die schnell mitmachen können, und Abläufe, die auch im nächsten Schuljahr funktionieren.</p>
                     <p class="purpose-start">Schon eine Person kann starten.<br>Ein Team kann daraus wachsen.</p>
                 </div>
