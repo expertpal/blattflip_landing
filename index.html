@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Blattflip – die einfache Schulbibliothek</title>
-    <meta name="description" content="Blattflip hilft Lehrkräften und ehrenamtlichen Eltern, ihre Schulbibliothek gemeinsam zu organisieren – einfach, datensparsam und ohne Werbetracking.">
+    <meta name="description" content="Die einfache Schulbibliothek für Grundschulen. Mit dem Smartphone ausleihen und Helferteams einbinden. 3 Monate kostenlos testen, danach 300 € pro Schulbibliothek und Jahr inkl. MwSt.">
     <meta name="theme-color" content="#f8f6ef">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -81,7 +81,7 @@
 
         .hero {
             text-align: center;
-            padding: clamp(72px, 14vh, 140px) 0 clamp(56px, 9vh, 96px);
+            padding: clamp(64px, 10vh, 100px) 0 40px;
         }
 
         .logo {
@@ -446,7 +446,7 @@
         /* ---------- Contact ---------- */
 
         .contact {
-            margin-top: clamp(56px, 9vw, 88px);
+            margin-top: 64px;
             padding: clamp(28px, 5vw, 48px);
             background: var(--sand);
             border-radius: var(--radius);
@@ -696,9 +696,320 @@
             text-decoration: underline;
         }
 
+        /* ---------- Purpose, pricing and FAQ ---------- */
+
+        .hero-reassurance {
+            margin: 20px auto 0;
+            color: var(--text);
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .purpose {
+            border-top: 1px solid var(--line);
+            padding: 52px 0 58px;
+        }
+
+        .purpose-layout {
+            display: grid;
+            grid-template-columns: 1.05fr 1fr;
+            gap: 44px;
+        }
+
+        .purpose h2 {
+            font-size: clamp(1.8rem, 3.8vw, 2.4rem);
+            line-height: 1.22;
+            text-wrap: initial;
+        }
+
+        .purpose h2 span {
+            display: block;
+            color: var(--green);
+            margin-top: 8px;
+        }
+
+        .purpose-copy p {
+            line-height: 1.75;
+            color: var(--text);
+        }
+
+        .purpose-copy p + p {
+            margin-top: 14px;
+        }
+
+        .purpose-copy .purpose-start {
+            color: var(--ink);
+            font-weight: 650;
+        }
+
+        .bar.is-current {
+            background: repeating-linear-gradient(135deg, #82ad98 0 5px, #b6d0be 5px 10px);
+        }
+
+        .bar.is-current:hover,
+        .bar.is-current:focus-visible,
+        .bar.is-current[aria-pressed="true"] {
+            background: repeating-linear-gradient(135deg, #387963 0 5px, #70a68d 5px 10px);
+        }
+
+        .pricing-section {
+            padding-top: 72px;
+        }
+
+        .section-lead {
+            color: var(--text);
+            line-height: 1.7;
+            margin-top: 14px;
+            max-width: 650px;
+        }
+
+        .pricing-layout {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            margin-top: 30px;
+            border: 1px solid var(--mint-line);
+            border-radius: var(--radius);
+            background: #fffdf7;
+            overflow: hidden;
+        }
+
+        .licence,
+        .pricing-side {
+            padding: 36px;
+        }
+
+        .price-label,
+        .trial-tag {
+            font-size: 0.875rem;
+            font-weight: 700;
+            color: var(--green);
+        }
+
+        .price {
+            margin-top: 12px;
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .price strong {
+            font-size: clamp(3.25rem, 8vw, 3.75rem);
+            font-weight: 750;
+            letter-spacing: -0.06em;
+            line-height: 1.1;
+        }
+
+        .price span,
+        .price-tax,
+        .price-footnote {
+            color: var(--text);
+        }
+
+        .price-tax,
+        .price-footnote {
+            font-size: 0.875rem;
+        }
+
+        .price-tax {
+            margin-top: 8px;
+        }
+
+        .included {
+            padding: 0;
+            margin: 26px 0 28px;
+            list-style: none;
+            display: grid;
+            gap: 14px;
+        }
+
+        .included li {
+            display: flex;
+            align-items: flex-start;
+            gap: 11px;
+            line-height: 1.5;
+        }
+
+        .included .icon {
+            width: 18px;
+            height: 18px;
+            color: var(--green);
+            margin-top: 3px;
+        }
+
+        .licence .button {
+            width: 100%;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .pricing-side {
+            background: var(--mint);
+        }
+
+        .pricing-side h3 {
+            font-size: 1.25rem;
+            line-height: 1.4;
+            letter-spacing: -0.02em;
+        }
+
+        .pricing-side p,
+        .multi-school p {
+            line-height: 1.65;
+            color: var(--text);
+            margin-top: 12px;
+        }
+
+        .trial-tag {
+            display: inline-block;
+            font-size: 0.8125rem;
+            letter-spacing: 0.03em;
+            margin-bottom: 12px;
+        }
+
+        .onboarding {
+            border-top: 1px solid #cbd9c4;
+            padding-top: 24px;
+            margin-top: 26px;
+        }
+
+        .onboarding h3 {
+            font-size: 1.0625rem;
+        }
+
+        .onboarding .setup-price {
+            color: var(--ink);
+            font-size: 1.125rem;
+            font-weight: 700;
+            margin-top: 8px;
+        }
+
+        .setup-tax {
+            font-size: 0.875rem;
+            font-weight: 400;
+        }
+
+        .price-footnote {
+            line-height: 1.6;
+            margin-top: 16px;
+        }
+
+        .multi-school {
+            margin-top: 28px;
+            padding: 24px 28px;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+        }
+
+        .multi-school h3 {
+            font-size: 1.125rem;
+            line-height: 1.4;
+        }
+
+        .multi-school p {
+            max-width: 680px;
+        }
+
+        .multi-school a {
+            display: inline-block;
+            margin-top: 14px;
+            color: var(--green);
+            font-weight: 650;
+            text-underline-offset: 4px;
+        }
+
+        .faq-section {
+            margin-top: 72px;
+            padding-top: 48px;
+            border-top: 1px solid var(--line);
+        }
+
+        .faq-list {
+            margin-top: 28px;
+        }
+
+        .faq-list details {
+            border-bottom: 1px solid var(--line);
+        }
+
+        .faq-list summary {
+            list-style: none;
+            font-weight: 650;
+            line-height: 1.55;
+            padding: 22px 40px 22px 0;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .faq-list summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq-list summary::after {
+            content: '+';
+            position: absolute;
+            right: 6px;
+            top: 20px;
+            font-size: 1.4rem;
+            color: var(--green);
+            font-weight: 400;
+        }
+
+        .faq-list details[open] summary::after {
+            content: '−';
+        }
+
+        .faq-answer {
+            padding: 0 38px 24px 0;
+            color: var(--text);
+            line-height: 1.8;
+            max-width: 760px;
+        }
+
+        .faq-answer p + p {
+            margin-top: 12px;
+        }
+
+        .form-privacy {
+            font-size: 0.8125rem;
+            color: var(--text);
+            line-height: 1.6;
+        }
+
         /* ---------- Responsive ---------- */
 
         @media (max-width: 760px) {
+            .purpose {
+                padding: 36px 0 44px;
+            }
+
+            .purpose-layout,
+            .pricing-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .purpose-layout {
+                gap: 24px;
+            }
+
+            .pricing-section {
+                padding-top: 52px;
+            }
+
+            .licence,
+            .pricing-side {
+                padding: 28px;
+            }
+
+            .pricing-side {
+                border-top: 1px solid var(--mint-line);
+            }
+
+            .faq-section {
+                margin-top: 52px;
+                padding-top: 36px;
+            }
+
             .trust {
                 grid-template-columns: 1fr;
                 gap: 24px;
@@ -717,7 +1028,25 @@
 
         @media (max-width: 520px) {
             .hero {
-                padding: 64px 0 48px;
+                padding: 64px 0 32px;
+            }
+
+            .hero-reassurance {
+                max-width: 260px;
+            }
+
+            .licence,
+            .pricing-side,
+            .multi-school {
+                padding: 24px;
+            }
+
+            .faq-list summary {
+                padding-right: 30px;
+            }
+
+            .faq-answer {
+                padding-right: 4px;
             }
 
             .flip {
@@ -808,10 +1137,23 @@
             <p class="claim">die einfache Schulbibliothek</p>
             <p class="intro">Mit Blattflip kann schon eine einzelne Lehrkraft oder ein Elternteil die Schulbibliothek für die ganze Schule verwalten.</p>
             <div class="hero-actions">
-                <a class="button" href="#kontakt" data-open-contact>Für Ihre Schule anfragen <svg class="icon"><use href="#i-arrow"/></svg></a>
+                <a class="button" href="#kontakt" data-open-contact>Für Ihre Schule anfragen <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 <a class="text-link" href="#einblick">Einblick in eine Schulbibliothek</a>
             </div>
+            <p class="hero-reassurance">Ein Smartphone genügt. Keine App-Installation nötig.</p>
         </header>
+
+        <section id="idee" class="purpose" aria-labelledby="purpose-title">
+            <div class="eyebrow">Für die Menschen hinter der Schulbibliothek</div>
+            <div class="purpose-layout">
+                <h2 id="purpose-title">Nicht nur Bücher verwalten.<span>Eine Schulbibliothek möglich machen.</span></h2>
+                <div class="purpose-copy">
+                    <p>Blattflip ist im Alltag einer bestehenden Grundschulbibliothek entstanden. Es unterstützt Lehrkräfte und Eltern dabei, die Bibliothek gemeinsam zu organisieren und Kindern den Zugang zu Büchern zu erleichtern.</p>
+                    <p>Deshalb geht es um mehr als einen Bücherkatalog: um eine einfache Ausleihe, Helferinnen und Helfer, die schnell mitmachen können, und Abläufe, die auch im nächsten Schuljahr funktionieren.</p>
+                    <p class="purpose-start">Schon eine Person kann starten.<br>Ein Team kann daraus wachsen.</p>
+                </div>
+            </div>
+        </section>
 
         <section id="einblick" class="proof" aria-labelledby="proof-title">
             <div class="proof-head">
@@ -840,7 +1182,7 @@
                     </div>
                 </div>
                 <p class="chart-detail" aria-live="polite"></p>
-                <p class="note">Abgeschlossene Monate. Schulferien und Öffnungstage beeinflussen die Anzahl der Ausleihen.</p>
+                <p class="note" data-stats-note>Schulferien und Öffnungstage beeinflussen die Anzahl der Ausleihen.</p>
             </div>
         </section>
 
@@ -870,7 +1212,7 @@
                     <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-scan-line"/></svg></span>
                     <div>
                         <h3>Scannen. Ausleihen. Fertig.</h3>
-                        <p>Ausleihe und Rückgabe per Scanner erfassen – mit kurzen Wegen durch die Anwendung.</p>
+                        <p>Buch mit dem Smartphone scannen, Kind auswählen, Ausleihe abschließen. Auch Rückgaben sind schnell erfasst.</p>
                     </div>
                 </article>
                 <article class="feature">
@@ -891,16 +1233,126 @@
                     <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-calendar-check"/></svg></span>
                     <div>
                         <h3>Entspannt ins neue Schuljahr</h3>
-                        <p>Den Schuljahreswechsel in wenigen Klicks vorbereiten und durchführen.</p>
+                        <p>Klassen ins neue Schuljahr überführen und die Bibliothek weiterführen – ohne jedes Jahr von vorne anzufangen.</p>
                     </div>
                 </article>
+                <article class="feature">
+                    <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span>
+                    <div>
+                        <h3>Neue Helfer einfach einbinden</h3>
+                        <p>Weitere Helferinnen und Helfer einladen und mit klaren Abläufen in den Bibliotheksalltag einführen.</p>
+                    </div>
+                </article>
+                <article class="feature">
+                    <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-school"/></svg></span>
+                    <div>
+                        <h3>Eigenständig organisieren</h3>
+                        <p>Die Bibliothek kann mit Blattflip starten, während die übrige Schulsoftware weiter genutzt wird.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="preise" class="pricing-section" aria-labelledby="pricing-title">
+            <div class="eyebrow">Einfach anfangen</div>
+            <h2 id="pricing-title">Ein fester Preis für Ihre Schulbibliothek.</h2>
+            <p class="section-lead">Probieren Sie Blattflip im eigenen Bibliotheksalltag aus. Wir helfen Ihnen beim Start.</p>
+            <div class="pricing-layout">
+                <article class="licence" aria-labelledby="licence-title">
+                    <h3 id="licence-title" class="price-label">Blattflip für Ihre Schule</h3>
+                    <p class="price"><strong>300 €</strong><span>/ Jahr</span></p>
+                    <p class="price-tax">Pro Schulbibliothek · inkl. MwSt.</p>
+                    <ul class="included">
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Alle Funktionen inklusive</span></li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Unbegrenzt viele Bücher</span></li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Unbegrenzt viele Schülerinnen, Schüler und Helferzugänge</span></li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>500 QR-Etiketten zum Start der bezahlten Nutzung</span></li>
+                    </ul>
+                    <a class="button" href="mailto:hello@blattflip.de?subject=Blattflip%20kostenlos%20testen" data-open-contact data-contact-intent="trial">Kostenlosen Test anfragen</a>
+                </article>
+                <div class="pricing-side">
+                    <span class="trial-tag">ERST IM ALLTAG AUSPROBIEREN</span>
+                    <h3>3 Monate kostenlos testen.<br>Mit Unterstützung beim Start.</h3>
+                    <p>Lernen Sie Blattflip mit Ihren eigenen Büchern und Ihrem Team kennen. In der Testphase können Sie vorhandene ISBN-Barcodes nutzen.</p>
+                    <div class="onboarding">
+                        <h3>Persönliche Einrichtung &amp; Einführung</h3>
+                        <p class="setup-price">150 € einmalig <span class="setup-tax">inkl. MwSt.</span></p>
+                        <p>Auf Wunsch richten wir Blattflip gemeinsam mit Ihnen ein und führen Ihr Team durch die wichtigsten Abläufe.</p>
+                        <p><strong>Optional.</strong> Sie können auch selbst starten; Unterstützung beim Einstieg ist bereits Teil des kostenlosen Tests.</p>
+                    </div>
+                </div>
+            </div>
+            <p class="price-footnote">Die 500 QR-Etiketten sind einmalig beim Einstieg in die bezahlte Nutzung enthalten. Die persönliche Einrichtung ist keine Voraussetzung für den Test oder die Jahreslizenz.</p>
+            <aside class="multi-school" aria-labelledby="multi-school-title">
+                <h3 id="multi-school-title">Mehrere Schulen? Individuelle Konditionen.</h3>
+                <p>Sie möchten Blattflip als Schulträger oder Schulverbund an mehreren Schulen einsetzen? Gerne erstellen wir ein gemeinsames Angebot für Ihre Schulbibliotheken.</p>
+                <a href="mailto:hello@blattflip.de?subject=Blattflip%20f%C3%BCr%20mehrere%20Schulen" data-open-contact data-contact-intent="multi-school">Angebot für mehrere Schulen anfragen</a>
+            </aside>
+        </section>
+
+        <section id="fragen" class="faq-section" aria-labelledby="faq-title">
+            <div class="eyebrow">Gut zu wissen</div>
+            <h2 id="faq-title">Passt Blattflip zu unserer Schule?</h2>
+            <div class="faq-list">
+                <details>
+                    <summary>Was unterscheidet Blattflip von umfangreichen Schulverwaltungs- und Bibliothekssystemen?</summary>
+                    <div class="faq-answer">
+                        <p>Blattflip wurde speziell für den Bibliotheksalltag an Grundschulen entwickelt und dort in der Praxis erprobt. Der Schwerpunkt liegt auf einer Aufgabe: die Schulbibliothek gemeinsam mit Lehrkräften und ehrenamtlichen Eltern einfach zu organisieren.</p>
+                        <p>Dazu gehören schnelle Ausleihen und Rückgaben am Smartphone, das Einbinden neuer Helferinnen und Helfer und ein einfacher Schuljahreswechsel. Ob Blattflip zu Ihrer Schule passt, können Sie im eigenen Alltag ausprobieren.</p>
+                    </div>
+                </details>
+                <details>
+                    <summary>Kann Blattflip neben unserer bestehenden Schulsoftware genutzt werden?</summary>
+                    <div class="faq-answer">
+                        <p>Ja. Blattflip funktioniert eigenständig. Sie können Ihre übrige Schulsoftware weiter nutzen und die Bibliothek separat organisieren. Eine Anbindung an ein anderes Schulverwaltungssystem ist für den Start nicht erforderlich.</p>
+                        <p>Eigenständig bedeutet allerdings nicht, dass Schülerdaten automatisch zwischen den Systemen synchronisiert werden.</p>
+                    </div>
+                </details>
+                <details>
+                    <summary>Was brauchen wir, um zu starten?</summary>
+                    <div class="faq-answer">
+                        <p>Ein Smartphone mit Kamera, Internetzugang und eine Person, die den Anfang macht. Blattflip läuft im Browser; eine App-Installation ist nicht nötig. Weitere Helferinnen und Helfer können Sie später einbinden.</p>
+                    </div>
+                </details>
+                <details>
+                    <summary>Wie läuft der kostenlose Test ab?</summary>
+                    <div class="faq-answer">
+                        <p>Fragen Sie den Test über das Kontaktformular an. Wir melden uns persönlich, besprechen Ihren Start und unterstützen Sie bei den ersten Schritten. Anschließend können Sie Blattflip drei Monate kostenlos im Schulalltag ausprobieren.</p>
+                        <p>Für den Test nutzen Sie vorhandene ISBN-Barcodes. Wenn Sie danach weitermachen möchten, besprechen wir die bezahlte Nutzung zu 300 € pro Schulbibliothek und Jahr inklusive MwSt.</p>
+                    </div>
+                </details>
+                <details>
+                    <summary>Ist die persönliche Einrichtung für 150 € notwendig?</summary>
+                    <div class="faq-answer">
+                        <p>Nein. Unterstützung beim Start gehört bereits zum kostenlosen Test. Die optionale persönliche Einrichtung und Einführung geht darüber hinaus: Wir richten Blattflip gemeinsam mit Ihnen ein und führen Ihr Team durch die Abläufe. Sie kostet einmalig 150 € inklusive MwSt.</p>
+                    </div>
+                </details>
+                <details>
+                    <summary>Wann erhalten wir die 500 QR-Etiketten?</summary>
+                    <div class="faq-answer">
+                        <p>Die 500 QR-Etiketten erhalten Sie einmalig zum Start der bezahlten Nutzung. Während der kostenlosen Testphase können Sie vorhandene ISBN-Barcodes verwenden. Wenn Sie Bücher ohne ISBN oder mehrere Exemplare eines Titels haben, klären wir beim Start, wie Sie diese am besten erfassen.</p>
+                    </div>
+                </details>
+                <details>
+                    <summary>Welche Daten der Kinder werden benötigt?</summary>
+                    <div class="faq-answer">
+                        <p>Für die Zuordnung der Ausleihen nutzt Blattflip den Vornamen, die Nachnamensinitiale und die Klasse. Der Zugriff erfolgt über berechtigte Helferinnen und Helfer. Es gibt kein Werbetracking.</p>
+                        <p>Diese Angaben sind datensparsam, aber innerhalb einer Schule nicht anonym. Öffentliche Bibliotheksstatistiken zeigen zusammengefasste Zahlen und keine einzelnen Kinder oder deren Ausleihen.</p>
+                    </div>
+                </details>
+                <details>
+                    <summary>Können wir auch mit einem kleinen Helferteam starten?</summary>
+                    <div class="faq-answer">
+                        <p>Ja. Schon eine Lehrkraft oder ein Elternteil kann mit der Einrichtung beginnen und weitere Helferinnen und Helfer einladen. Wie häufig Ihre Bibliothek öffnet und wie viele Personen vor Ort helfen, entscheiden Sie passend zu Ihrem Schulalltag.</p>
+                    </div>
+                </details>
             </div>
         </section>
 
         <section id="kontakt" class="contact" aria-labelledby="contact-title">
             <div>
                 <h2 id="contact-title">Auch etwas für Ihre Schule?</h2>
-                <p>Wir suchen weitere Schulen, die Blattflip nutzen und mit ihrem Feedback weiterentwickeln möchten.</p>
+                <p>Sie möchten starten oder haben noch Fragen? Erzählen Sie uns kurz von Ihrer Schulbibliothek. Wir melden uns persönlich bei Ihnen.</p>
                 <p class="mail"><a href="mailto:hello@blattflip.de">hello@blattflip.de</a></p>
             </div>
             <a class="button" href="mailto:hello@blattflip.de?subject=Blattflip%20an%20unserer%20Schule" data-open-contact>
@@ -950,17 +1402,91 @@
                         <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
                     </div>
                     <p class="form-error" role="alert" hidden>Ihre Anfrage konnte leider nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie uns an <a href="mailto:hello@blattflip.de">hello@blattflip.de</a>.</p>
+                    <p class="form-privacy">Wir verwenden Ihre Angaben, um Ihre Anfrage zu beantworten. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
                     <button type="submit" class="button">Anfrage senden</button>
                 </form>
             </div>
 
             <div class="modal-success" hidden>
                 <div class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></div>
-                <p role="status">Vielen Dank für Ihr Interesse! Wir melden uns bald bei Ihnen, um zu besprechen, wie Blattflip an Ihrer Schule eingesetzt werden könnte.</p>
+                <p role="status">Vielen Dank für Ihr Interesse! Wir melden uns bald persönlich bei Ihnen.</p>
                 <button type="button" class="button" data-close>Schließen</button>
             </div>
         </div>
     </dialog>
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Was unterscheidet Blattflip von umfangreichen Schulverwaltungs- und Bibliothekssystemen?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Blattflip wurde speziell für den Bibliotheksalltag an Grundschulen entwickelt und dort in der Praxis erprobt. Der Schwerpunkt liegt auf einer Aufgabe: die Schulbibliothek gemeinsam mit Lehrkräften und ehrenamtlichen Eltern einfach zu organisieren.\n\nDazu gehören schnelle Ausleihen und Rückgaben am Smartphone, das Einbinden neuer Helferinnen und Helfer und ein einfacher Schuljahreswechsel. Ob Blattflip zu Ihrer Schule passt, können Sie im eigenen Alltag ausprobieren."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Kann Blattflip neben unserer bestehenden Schulsoftware genutzt werden?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ja. Blattflip funktioniert eigenständig. Sie können Ihre übrige Schulsoftware weiter nutzen und die Bibliothek separat organisieren. Eine Anbindung an ein anderes Schulverwaltungssystem ist für den Start nicht erforderlich.\n\nEigenständig bedeutet allerdings nicht, dass Schülerdaten automatisch zwischen den Systemen synchronisiert werden."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Was brauchen wir, um zu starten?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ein Smartphone mit Kamera, Internetzugang und eine Person, die den Anfang macht. Blattflip läuft im Browser; eine App-Installation ist nicht nötig. Weitere Helferinnen und Helfer können Sie später einbinden."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Wie läuft der kostenlose Test ab?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Fragen Sie den Test über das Kontaktformular an. Wir melden uns persönlich, besprechen Ihren Start und unterstützen Sie bei den ersten Schritten. Anschließend können Sie Blattflip drei Monate kostenlos im Schulalltag ausprobieren.\n\nFür den Test nutzen Sie vorhandene ISBN-Barcodes. Wenn Sie danach weitermachen möchten, besprechen wir die bezahlte Nutzung zu 300 € pro Schulbibliothek und Jahr inklusive MwSt."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Ist die persönliche Einrichtung für 150 € notwendig?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Nein. Unterstützung beim Start gehört bereits zum kostenlosen Test. Die optionale persönliche Einrichtung und Einführung geht darüber hinaus: Wir richten Blattflip gemeinsam mit Ihnen ein und führen Ihr Team durch die Abläufe. Sie kostet einmalig 150 € inklusive MwSt."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Wann erhalten wir die 500 QR-Etiketten?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Die 500 QR-Etiketten erhalten Sie einmalig zum Start der bezahlten Nutzung. Während der kostenlosen Testphase können Sie vorhandene ISBN-Barcodes verwenden. Wenn Sie Bücher ohne ISBN oder mehrere Exemplare eines Titels haben, klären wir beim Start, wie Sie diese am besten erfassen."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Welche Daten der Kinder werden benötigt?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Für die Zuordnung der Ausleihen nutzt Blattflip den Vornamen, die Nachnamensinitiale und die Klasse. Der Zugriff erfolgt über berechtigte Helferinnen und Helfer. Es gibt kein Werbetracking.\n\nDiese Angaben sind datensparsam, aber innerhalb einer Schule nicht anonym. Öffentliche Bibliotheksstatistiken zeigen zusammengefasste Zahlen und keine einzelnen Kinder oder deren Ausleihen."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Können wir auch mit einem kleinen Helferteam starten?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ja. Schon eine Lehrkraft oder ein Elternteil kann mit der Einrichtung beginnen und weitere Helferinnen und Helfer einladen. Wie häufig Ihre Bibliothek öffnet und wie viele Personen vor Ort helfen, entscheiden Sie passend zu Ihrem Schulalltag."
+                    }
+                }
+            ]
+        }
+    </script>
 
     <script>
         /*
@@ -971,24 +1497,24 @@
         const STATS_URL = API_BASE + '/api/v1/public/library-stats';
         const CONTACT_URL = 'https://api.blattflip.de/api/v1/public/contact-requests';
 
-        // Shown until (or if) the endpoint responds. Same shape as the GET /library-stats response.
+        // Public statistics snapshot from 8 December 2026, shown until the endpoint responds.
         const FALLBACK_STATS = {
             schemaVersion: 1,
-            generatedAt: '2026-11-01T03:00:00Z',
-            isSample: true,
+            generatedAt: '2026-12-08T12:26:55.262Z',
+            isSample: false,
             library: { city: 'Düsseldorf' },
             metrics: {
-                booksInStock: { value: 691, approximate: false },
-                students: { value: 450, approximate: true },
-                volunteers: { value: 30, approximate: true }
+                booksInStock: { value: 796, approximate: false },
+                students: { value: 433, approximate: true },
+                volunteers: { value: 56, approximate: true }
             },
             loansPerMonth: [
-                { month: '2025-11', count: 280 }, { month: '2025-12', count: 190 },
-                { month: '2026-01', count: 255 }, { month: '2026-02', count: 300 },
-                { month: '2026-03', count: 345 }, { month: '2026-04', count: 180 },
-                { month: '2026-05', count: 290 }, { month: '2026-06', count: 365 },
-                { month: '2026-07', count: 120 }, { month: '2026-08', count: 65 },
-                { month: '2026-09', count: 355 }, { month: '2026-10', count: 320 }
+                { month: '2026-01', count: 0 }, { month: '2026-02', count: 0 },
+                { month: '2026-03', count: 70 }, { month: '2026-04', count: 108 },
+                { month: '2026-05', count: 119 }, { month: '2026-06', count: 164 },
+                { month: '2026-07', count: 52 }, { month: '2026-08', count: 0 },
+                { month: '2026-09', count: 220 }, { month: '2026-10', count: 171 },
+                { month: '2026-11', count: 305 }, { month: '2026-12', count: 70 }
             ]
         };
 
@@ -1003,6 +1529,10 @@
             const axis = document.querySelector('.axis');
             const detail = document.querySelector('.chart-detail');
             const period = document.querySelector('.chart-period');
+            const statsNote = document.querySelector('[data-stats-note]');
+            const openingDaysNote = statsNote.textContent;
+            const reportMonthFormat = new Intl.DateTimeFormat('de-DE', { timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit' });
+            const reportDateFormat = new Intl.DateTimeFormat('de-DE', { timeZone: 'Europe/Berlin', day: '2-digit', month: '2-digit', year: 'numeric' });
             const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             const canObserve = 'IntersectionObserver' in window;
 
@@ -1077,10 +1607,18 @@
                     }
                 });
 
-                const months = (data.loansPerMonth || []).map(({ month, count }) => {
+                const generatedDate = new Date(data.generatedAt);
+                const hasDate = Number.isFinite(generatedDate.getTime());
+                const parts = hasDate ? reportMonthFormat.formatToParts(generatedDate) : [];
+                const reportMonth = hasDate ? parts.find(p => p.type === 'year').value + '-' + parts.find(p => p.type === 'month').value : '';
+                const months = data.loansPerMonth.map(({ month, count }) => {
                     const { year, index } = parseMonth(month);
-                    return { short: MONTHS_SHORT[index], long: MONTHS_LONG[index] + ' ' + year, year, index, count };
+                    return { short: MONTHS_SHORT[index], long: MONTHS_LONG[index] + ' ' + year, year, index, count, current: month === reportMonth };
                 });
+                const hasCurrentMonth = months.some(m => m.current);
+                statsNote.textContent = (hasDate ? 'Stand: ' + reportDateFormat.format(generatedDate) + '. ' : '')
+                    + (hasCurrentMonth ? 'Der laufende Monat ist zum angegebenen Stand noch nicht abgeschlossen. ' : '')
+                    + openingDaysNote;
 
                 if (months.length) {
                     const first = months[0];
@@ -1104,12 +1642,14 @@
                 buttons = months.map(m => {
                     const button = document.createElement('button');
                     button.type = 'button';
-                    button.className = 'bar';
+                    button.className = m.current ? 'bar is-current' : 'bar';
                     button.dataset.height = (m.count / max * 100) + '%';
-                    button.setAttribute('aria-label', m.long + ': ' + nf.format(m.count) + ' Ausleihen');
+                    const countLabel = nf.format(m.count) + ' Ausleihen';
+                    const currentLabel = 'laufender Monat';
+                    button.setAttribute('aria-label', m.long + ': ' + countLabel + (m.current ? ', ' + currentLabel : ''));
                     const select = () => {
                         buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
-                        detail.innerHTML = '<strong>' + m.long + '</strong> · ' + nf.format(m.count) + ' Ausleihen';
+                        detail.innerHTML = '<strong>' + m.long + '</strong> · ' + countLabel + (m.current ? ' · ' + currentLabel : '');
                     };
                     button.addEventListener('click', select);
                     button.addEventListener('mouseenter', select);
@@ -1158,8 +1698,39 @@
             const submit = form.querySelector('button[type="submit"]');
             const email = form.elements.email;
             const school = form.elements.school;
+            const message = form.elements.message;
+            const title = document.getElementById('modal-title');
+            const intro = modal.querySelector('.modal-intro');
+            const schoolLabel = form.querySelector('label[for="cf-school"]');
+            const schoolError = document.getElementById('cf-school-error');
 
             if (typeof modal.showModal !== 'function') return; // fall back to links (mailto / #kontakt)
+
+            const general = {
+                title: title.textContent,
+                intro: intro.textContent,
+                schoolLabel: schoolLabel.textContent,
+                schoolError: schoolError.textContent,
+                topic: ''
+            };
+            const intents = new Map([
+                ['trial', {
+                    ...general,
+                    title: 'Blattflip kostenlos testen',
+                    topic: 'Anfrage: Kostenloser Test'
+                }],
+                ['multi-school', {
+                    title: 'Blattflip für mehrere Schulen',
+                    intro: 'Erzählen Sie uns kurz, für wie viele Schulen Sie Blattflip einsetzen möchten. Wir melden uns persönlich bei Ihnen und besprechen ein passendes Angebot.',
+                    schoolLabel: 'Schulträger / Organisation',
+                    schoolError: 'Bitte geben Sie Ihren Schulträger oder Ihre Organisation an.',
+                    topic: 'Anfrage: Angebot für mehrere Schulen'
+                }]
+            ]);
+            const drafts = new Map();
+            const separator = '\n\n';
+            const messageLimit = message.maxLength;
+            let active = general;
 
             const reset = () => {
                 form.reset();
@@ -1186,7 +1757,24 @@
 
             document.querySelectorAll('[data-open-contact]').forEach(el => el.addEventListener('click', e => {
                 e.preventDefault();
-                if (!successView.hidden) reset();
+                if (!submit.disabled) {
+                    if (!successView.hidden) reset();
+                    const next = intents.get(el.dataset.contactIntent) || general;
+                    if (next !== active) {
+                        drafts.set(active, { school: school.value, message: message.value });
+                        const draft = drafts.get(next);
+                        school.value = draft?.school || '';
+                        message.value = draft?.message || '';
+                        title.textContent = next.title;
+                        intro.textContent = next.intro;
+                        schoolLabel.textContent = next.schoolLabel;
+                        schoolError.textContent = next.schoolError;
+                        message.maxLength = next.topic ? messageLimit - next.topic.length - separator.length : messageLimit;
+                        formError.hidden = true;
+                        [email, school].forEach(f => setInvalid(f, false));
+                        active = next;
+                    }
+                }
                 modal.showModal();
             }));
 
@@ -1194,7 +1782,10 @@
 
             // Close when clicking the backdrop.
             modal.addEventListener('click', e => {
-                if (e.target === modal) modal.close();
+                if (e.target === modal) {
+                    const { left, right, top, bottom } = modal.getBoundingClientRect();
+                    if (e.clientX < left || e.clientX > right || e.clientY < top || e.clientY > bottom) modal.close();
+                }
             });
 
             modal.addEventListener('close', () => {
@@ -1208,13 +1799,13 @@
             form.addEventListener('submit', async e => {
                 e.preventDefault();
                 formError.hidden = true;
-                if (!validate()) return;
+                if (submit.disabled || !validate()) return;
 
                 const payload = {
                     name: form.elements.name.value.trim() || null,
                     email: email.value.trim(),
                     school: school.value.trim(),
-                    message: form.elements.message.value.trim() || null,
+                    message: [active.topic, message.value.trim()].filter(Boolean).join(separator) || null,
                     website: form.elements.website.value, // honeypot, must stay empty
                     source: 'landing',
                     utm: Object.fromEntries([...new URLSearchParams(location.search)].filter(([k]) => k.startsWith('utm_')))
