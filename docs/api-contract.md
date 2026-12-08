@@ -1,6 +1,6 @@
 # Landing page – FE/BE API contract
 
-Two public, unauthenticated endpoints are used by `index.html` and `index_new.html`:
+Two public, unauthenticated endpoints are used by `index.html`, `index_new.html`, and `index_new2.html`:
 
 | Purpose | Method & path |
 |---|---|
@@ -80,16 +80,16 @@ Example: [`library-stats.example.json`](library-stats.example.json)
 
 ### Rules for the backend
 
-- Include only **completed** months (the current month is excluded). The page says "Abgeschlossene Monate".
-- Return the **last 12** completed months. Months without loans (e.g. holidays) must be present with `count: 0`
-  rather than omitted, so the chart has no gaps.
+- The original pages expect the **last 12 completed months**. `index_new2.html` also accepts a rolling 12-month response that includes the month of `generatedAt`. In that case it marks that month as incomplete, using `Europe/Berlin` to determine the report month.
+- Months without loans (e.g. holidays) must be present with `count: 0` rather than omitted, so the chart has no gaps.
 - Labels, month names, axis scale and number formatting are done by the FE; the BE sends raw values only.
 - Caching: the data changes at most daily. Send `Cache-Control: public, max-age=3600` (or longer).
 
 ### Errors
 
 Any non-`2xx` response, a timeout (5 s), invalid JSON or a schema mismatch → the FE silently keeps its
-built-in fallback data (`FALLBACK_STATS` in the page script, marked `isSample: true`).
+built-in fallback data (`FALLBACK_STATS` in the page script). The original pages use sample data;
+`index_new2.html` uses a dated snapshot of public statistics.
 No error body is required.
 
 ---
@@ -129,6 +129,11 @@ Accept: application/json
 | `utm` | object<string,string> | yes | `utm_*` query params of the landing page URL, may be `{}`. | – |
 
 Strings are trimmed by the FE; empty optional fields are sent as `null`.
+
+In `index_new2.html`, trial and multi-school inquiries reuse this payload. The frontend prepends a
+German inquiry label to `message` (within the 2,000-character limit) rather than sending an
+undocumented `inquiry_type` field. For multi-school inquiries, `school` carries the school authority
+or organization.
 
 ### Responses
 
