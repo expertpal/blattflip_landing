@@ -1537,7 +1537,6 @@
             const canObserve = 'IntersectionObserver' in window;
 
             let buttons = [];
-            let grown = false;
             let settleTimer;
 
             const parseMonth = ym => {
@@ -1561,8 +1560,6 @@
 
             // Staggered delays + overshoot easing: bars rise left to right like a wave and settle.
             const grow = () => {
-                if (grown) return;
-                grown = true;
                 buttons.forEach((b, i) => {
                     b.style.transitionDelay = '0s, ' + (i * 70) + 'ms';
                     b.style.height = b.dataset.height;
@@ -1571,21 +1568,9 @@
                 settleTimer = setTimeout(() => buttons.forEach(b => { b.style.transitionDelay = ''; }), buttons.length * 70 + 900);
             };
 
-            const observer = canObserve ? new IntersectionObserver(entries => {
-                if (entries.some(e => e.isIntersecting)) {
-                    grow();
-                    observer.disconnect();
-                }
-            }, { threshold: 0.3 }) : null;
-
-            // Collapse bars and wait until the chart is visible to play the wave.
-            const arm = () => {
+            // Collapse instantly, then replay the wave.
+            const replay = () => {
                 clearTimeout(settleTimer);
-                grown = false;
-                if (reduceMotion || !observer) {
-                    grow();
-                    return;
-                }
                 buttons.forEach(b => {
                     b.style.transition = 'none';
                     b.style.transitionDelay = '';
@@ -1593,6 +1578,19 @@
                 });
                 void bars.offsetHeight;
                 buttons.forEach(b => { b.style.transition = ''; });
+                grow();
+            };
+
+            const observer = canObserve && !reduceMotion ? new IntersectionObserver(entries => {
+                if (entries.some(e => e.isIntersecting)) {
+                    replay();
+                    observer.disconnect();
+                }
+            }, { threshold: 0.3 }) : null;
+
+            // Bars stay fully drawn (print-safe); the observer only triggers a replay.
+            const arm = () => {
+                if (!observer) return;
                 observer.disconnect();
                 observer.observe(bars);
             };
@@ -1644,6 +1642,7 @@
                     button.type = 'button';
                     button.className = m.current ? 'bar is-current' : 'bar';
                     button.dataset.height = (m.count / max * 100) + '%';
+                    button.style.height = button.dataset.height;
                     const countLabel = nf.format(m.count) + ' Ausleihen';
                     const currentLabel = 'laufender Monat';
                     button.setAttribute('aria-label', m.long + ': ' + countLabel + (m.current ? ', ' + currentLabel : ''));
@@ -1686,6 +1685,16 @@
 
             // Replay the wave whenever the "Einblick" link is used.
             document.querySelectorAll('a[href="#einblick"]').forEach(link => link.addEventListener('click', arm));
+
+            // Avoid a half-grown chart if printing happens mid-animation.
+            window.addEventListener('beforeprint', () => {
+                clearTimeout(settleTimer);
+                buttons.forEach(b => {
+                    b.style.transition = 'none';
+                    b.style.transitionDelay = '';
+                    b.style.height = b.dataset.height;
+                });
+            });
         })();
 
         /* ---------- Contact modal ---------- */
