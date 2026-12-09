@@ -393,6 +393,30 @@
             color: var(--text);
         }
 
+        /* Real application overview */
+        .app-overview { display:grid; grid-template-columns:minmax(0,1fr) 240px; align-items:center; gap:48px; padding:16px 0 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+        .app-overview h2 { max-width:480px; font-size:clamp(1.55rem,2.5vw,1.8rem); line-height:1.25; }
+        .app-overview-copy > p { margin-top:16px; color:var(--text); font-size:1rem; line-height:1.75; max-width:420px; }
+        .app-overview-copy .app-reassurance { margin-top:16px; color:var(--ink); font-weight:650; }
+        .app-overview figure { margin:0; width:100%; max-width:200px; aspect-ratio:2 / 3; overflow:hidden; justify-self:center; -webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 12px),transparent); mask-image:linear-gradient(to bottom,#000 calc(100% - 12px),transparent); }
+        .app-phone { position:relative; aspect-ratio:9 / 19.5; border:3px solid #252824; border-radius:25px; padding-top:12px; overflow:hidden; background:#f9fbfc; box-shadow:0 0 0 1px #8c9288, 0 14px 30px #233f2c14; }
+        .app-phone::before { content:''; position:absolute; top:2px; left:50%; transform:translateX(-50%); width:3px; height:3px; border-radius:50%; background:#30342f; }
+        .app-phone img { display:block; width:100%; height:auto; }
+        .app-overview + .features-section { border-top:0; padding-top:32px; }
+        @media (max-width:760px) {
+            .app-overview { grid-template-columns:minmax(0,1fr); gap:24px; padding:28px 0 0; }
+            .app-overview-copy > p { max-width:560px; }
+            .app-overview figure { max-width:208px; }
+            .app-phone { border-width:4px; border-radius:25px; padding-top:12px; }
+            .app-phone::before { top:3px; width:4px; height:4px; }
+        }
+
+        /* Charts must print: browsers drop backgrounds by default */
+        .bar, .bars { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        @media print {
+            .bar { transition: none; height: var(--v) !important; }
+        }
+
         /* ---------- Features ---------- */
 
         .features-section {
@@ -1148,8 +1172,8 @@
             <div class="purpose-layout">
                 <h2 id="purpose-title">Nicht nur Bücher verwalten.<span>Eine Schulbibliothek möglich machen.</span></h2>
                 <div class="purpose-copy">
-                    <p>Blattflip ist im Alltag einer bestehenden Grundschulbibliothek entstanden. Es unterstützt Lehrkräfte und Eltern dabei, die Bibliothek gemeinsam zu organisieren und Kindern den Zugang zu Büchern zu erleichtern.</p>
-                    <p>Deshalb geht es um mehr als einen Bücherkatalog: um eine einfache Ausleihe, Helferinnen und Helfer, die schnell mitmachen können, und Abläufe, die auch im nächsten Schuljahr funktionieren.</p>
+                    <p>Blattflip ist im Alltag einer bestehenden Grundschulbibliothek entstanden. Dort organisieren Lehrkräfte und ehrenamtliche Eltern gemeinsam die Ausleihe.</p>
+                    <p>Statt handschriftlicher Ausleihlisten und aufwendiger Abstimmung gibt es einen gemeinsamen, aktuellen Überblick. Bücher werden direkt am Smartphone gescannt, ausgeliehen und zurückgegeben.</p>
                     <p class="purpose-start">Schon eine Person kann starten.<br>Ein Team kann daraus wachsen.</p>
                 </div>
             </div>
@@ -1172,13 +1196,13 @@
             <div class="chart-card">
                 <div class="chart-top">
                     <h3 class="chart-title">Erfasste Ausleihen pro Monat</h3>
-                    <span class="chart-period"></span>
+                    <span class="chart-period">Jan. 2026 – Dez. 2026</span>
                 </div>
                 <div class="chart" role="group" aria-label="Balkendiagramm der Ausleihen pro Monat. Monat auswählen, um den Wert zu sehen.">
-                    <div class="axis" aria-hidden="true"></div>
+                    <div class="axis" aria-hidden="true"><span style="top:0%">400</span><span style="top:25%">300</span><span style="top:50%">200</span><span style="top:75%">100</span><span style="top:100%">0</span></div>
                     <div class="plot">
-                        <div class="bars"></div>
-                        <div class="months" aria-hidden="true"></div>
+                        <div class="bars"><button type="button" class="bar" style="height:0.0%;--v:0.0%" aria-label="Januar 2026: 0 Ausleihen"></button><button type="button" class="bar" style="height:0.0%;--v:0.0%" aria-label="Februar 2026: 0 Ausleihen"></button><button type="button" class="bar" style="height:17.5%;--v:17.5%" aria-label="März 2026: 70 Ausleihen"></button><button type="button" class="bar" style="height:27.0%;--v:27.0%" aria-label="April 2026: 108 Ausleihen"></button><button type="button" class="bar" style="height:29.75%;--v:29.75%" aria-label="Mai 2026: 119 Ausleihen"></button><button type="button" class="bar" style="height:41.0%;--v:41.0%" aria-label="Juni 2026: 164 Ausleihen"></button><button type="button" class="bar" style="height:13.0%;--v:13.0%" aria-label="Juli 2026: 52 Ausleihen"></button><button type="button" class="bar" style="height:0.0%;--v:0.0%" aria-label="August 2026: 0 Ausleihen"></button><button type="button" class="bar" style="height:55.0%;--v:55.0%" aria-label="September 2026: 220 Ausleihen"></button><button type="button" class="bar" style="height:42.75%;--v:42.75%" aria-label="Oktober 2026: 171 Ausleihen"></button><button type="button" class="bar" style="height:76.25%;--v:76.25%" aria-label="November 2026: 305 Ausleihen"></button><button type="button" class="bar is-current" style="height:17.5%;--v:17.5%" aria-label="Dezember 2026: 70 Ausleihen"></button></div>
+                        <div class="months" aria-hidden="true"><span>Jan</span><span>Feb</span><span>Mär</span><span>Apr</span><span>Mai</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Okt</span><span>Nov</span><span>Dez</span></div>
                     </div>
                 </div>
                 <p class="chart-detail" aria-live="polite"></p>
@@ -1202,6 +1226,19 @@
                 <h3>Aus dem Schulalltag</h3>
                 <p>In einer echten Schulbibliothek entwickelt und im täglichen Einsatz weitergedacht.</p>
             </article>
+        </section>
+
+        <section id="app-einblick" class="app-overview" aria-labelledby="app-overview-title">
+            <div class="app-overview-copy">
+                <h2 id="app-overview-title">Ihre Schulbibliothek am Smartphone.</h2>
+                <p>Bücher scannen, ausleihen und zurückgeben. Alles Wichtige auf einen Blick – auch für neue Helfende.</p>
+                <p class="app-reassurance">Keine App-Installation nötig.</p>
+            </div>
+            <figure>
+                <div class="app-phone">
+                    <img src="images/blattflip_overview.png" width="500" height="696" loading="lazy" decoding="async" alt="Blattflip-Startansicht mit Ausleihe, Rückgabe, Status, überfälligen Büchern und Schüler-QR sowie einer Übersicht über den Buchbestand.">
+                </div>
+            </figure>
         </section>
 
         <section class="features-section" aria-labelledby="feature-title">
@@ -1643,6 +1680,7 @@
                     button.className = m.current ? 'bar is-current' : 'bar';
                     button.dataset.height = (m.count / max * 100) + '%';
                     button.style.height = button.dataset.height;
+                    button.style.setProperty('--v', button.dataset.height);
                     const countLabel = nf.format(m.count) + ' Ausleihen';
                     const currentLabel = 'laufender Monat';
                     button.setAttribute('aria-label', m.long + ': ' + countLabel + (m.current ? ', ' + currentLabel : ''));
